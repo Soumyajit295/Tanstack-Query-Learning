@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Learn JSON Server",
+      "description": "Understand how to use JSON Server as a mock API",
+      "isCompleted": false
+    },
+    {
+      "id": "2",
+      "title": "Build Todo App",
+      "description": "Create a React app that connects to JSON Server",
+      "isCompleted": true
+    }
+  ]
+}
